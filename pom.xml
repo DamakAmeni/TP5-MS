@@ -10,6 +10,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>eureka-service</module>
+        <module>config-service</module>
         <module>calcul-service</module>
         <module>historique-service</module>
         <module>gateway-service</module>
